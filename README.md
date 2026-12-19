@@ -46,3 +46,7 @@ python build.py
 ## 恢复厂家原版
 
 先关掉 `DcTester`，再把 `libusb-1.0.original.dll` 复制成 `libusb-1.0.dll`。
+
+## 许可证
+
+本仓库里的代理源码使用 [MIT 许可证](LICENSE)。版权人是 Mithrosah。厂家的 DcTester 程序要单独从炬为官网获取，不在这个许可证里。
